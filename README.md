@@ -2,4 +2,4 @@
 
 <p align="center"><b><a href="https://taa28d.github.io/">ポートフォリオ</a></b></p>
 
-<p align="center"><b><a href="https://taa28d.github.io/toeic-mimi/">Mimi's TOEIC</a>　　<a href="https://taa28d.github.io/card-navi/">カードナビ</a>　　<a href="https://taa28d.github.io/korean-number-quiz/">Seoul Letters</a></b></p>
+<p align="center"><b><a href="https://taa28d.github.io/toeic-mimi/">Mimi's TOEIC</a>　　<a href="https://taa28d.github.io/card-navi/">カードナビ</a>　　<a href="https://taa28d.github.io/seoul-letters/">Seoul Letters</a></b></p>
